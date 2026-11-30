@@ -26,24 +26,26 @@ USAGE Example
 {% endcomment %}
 
 <article>
-    <!-- Tag -->
-    {% if include.tag %}
-        <span class="tag" data-i18n="{{ include.tag }}"></span>
-    {% endif %}
+    <div class="block-header">
+        <!-- Tag -->
+        {% if include.tag %}
+            <span class="tag" data-i18n="{{ include.tag }}"></span>
+        {% endif %}
 
-    <!-- Title -->
-    {% if include.title %}
-        {% assign h = include.h | default: "h1" %}
-        <{{ h }}
-            class="title"
-            data-i18n-html="{{ include.title }}">
-        </{{ h }}>
-    {% endif %}
+        <!-- Title -->
+        {% if include.title %}
+            {% assign h = include.h | default: "h1" %}
+            <{{ h }}
+                class="title"
+                data-i18n-html="{{ include.title }}">
+            </{{ h }}>
+        {% endif %}
 
-    <!-- A subtitle paragraph -->
-    {% if include.sub %}
-        <p data-i18n-html="{{ include.sub }}"></p>
-    {% endif %}
+        <!-- A subtitle paragraph -->
+        {% if include.sub %}
+            <p data-i18n-html="{{ include.sub }}"></p>
+        {% endif %}
+    </div>
 
     <!-- Image -->
     {% if include.img and include.img_alt %}

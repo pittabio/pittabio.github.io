@@ -1,5 +1,11 @@
 @use "../common/base";
 
+.block-header {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
 /* Little images skills */
 %img-skills {
     width: clamp(40px, 0.521vw + 30px, 50px);
