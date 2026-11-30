@@ -43,7 +43,6 @@ USAGE Example
     <!-- A subtitle paragraph -->
     {% if include.sub %}
         <p data-i18n-html="{{ include.sub }}"></p>
-        <br>
     {% endif %}
 
     <!-- Image -->
@@ -81,7 +80,6 @@ USAGE Example
 
     <!-- If the url is imported, then it's a button -->
     {% if include.url %}
-        <br><!-- break -->
         <a class="btn big" href="{{ include.url | relative_url }}" target="_blank">
             <span data-i18n="{{ include.btn_text }}"></span>
             <span class="arrow-svg"></span>
