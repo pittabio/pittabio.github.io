@@ -4,7 +4,6 @@
     "hero": {
         "tag": "Gameplay Developer · Unreal Engine C++",
         "title": "Fabio Pittaccio",
-        "cta": "View All Projects",
         "desc": [
             "I am a <strong>Gameplay Developer</strong> specialized in <strong>Unreal Engine</strong> with a solid foundation in C++,",
             "dedicated to creating engaging and high-performance gaming mechanics.",
@@ -15,6 +14,7 @@
             "Whether it's exploring ancient ruins or implementing complex AI systems,",
             "<strong>my goal</strong> is to transform great ideas into solid, high-performance products."
         ],
+        "cta": "View All Projects",
         "info": {
             "published": "Published Games",
             "engine": "Primary Engine",
