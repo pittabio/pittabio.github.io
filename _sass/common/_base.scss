@@ -227,12 +227,21 @@ em {
 // A normal container
 article {
     @include container-style;
+
+    .btn, img {
+        margin-top: 1.5rem;
+    }
 }
 
 // Default site container
 .cont {
     @include container-style;
     padding-top: var(--pad-top);
+
+    // Automatically adds a space between the various direct child elements of a .cont section
+    > * + * {
+        margin-top: 1.5rem;
+    }
 }
 
 // Default site container
