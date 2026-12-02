@@ -1,3 +1,5 @@
+  ## 1. Core Stack ##
+
 # Unreal Engine
 - name: "Unreal Engine logo"
   image: "/media/logo/skills/unreal.png"
@@ -18,6 +20,19 @@
   license_url: "https://isocpp.org/home/terms-of-use"
   note: "tools.note.cpp"
 
+# JetBrains Rider
+- name: "JetBrains Rider logo"
+  image: "/media/logo/skills/rider.png"
+  author: "JetBrains s.r.o."
+  author_url: "https://www.jetbrains.com/"
+  source: "JetBrains Brand Assets"
+  source_url: "https://www.jetbrains.com/company/brand/"
+  license: "Trademark of JetBrains s.r.o."
+  license_url: "https://www.jetbrains.com/company/brand/"
+  note: "tools.note.jetbrains.rider"
+
+  ## 2. Version Control ##
+
 # Git
 - name: "Git logo"
   image: "/media/logo/skills/git.png"
@@ -26,6 +41,16 @@
   source_url: "https://git-scm.com/community/logos"
   license: "Creative Commons Attribution 3.0 Unported License"
   license_url: "https://creativecommons.org/licenses/by/3.0/"
+
+# GitKraken
+- name: "GitKraken logo"
+  image: "/media/logo/skills/gitkraken.png"
+  author: "GitKraken (formerly Axosoft LLC)"
+  source: "GitKraken Store"
+  source_url: "https://gitkraken.com/store#logos"
+  license: "Trademark of Axosoft, LLC (GitKraken)"
+  license_url: "https://gitkraken.com/store#logos"
+  note: "tools.note.gitkraken"
 
 # GitHub
 - name: "GitHub Invertocat"
@@ -47,15 +72,7 @@
   license_url: "https://handbook.gitlab.com/handbook/marketing/brand-experience/trademark-guidelines/"
   note: "tools.note.gitlab"
 
-# GitKraken
-- name: "GitKraken logo"
-  image: "/media/logo/skills/gitkraken.png"
-  author: "GitKraken (formerly Axosoft LLC)"
-  source: "GitKraken Store"
-  source_url: "https://gitkraken.com/store#logos"
-  license: "Trademark of Axosoft, LLC (GitKraken)"
-  license_url: "https://gitkraken.com/store#logos"
-  note: "tools.note.gitkraken"
+  ## 3. Platforms ##
 
 # Android
 - name: "Android robot logo"
@@ -67,38 +84,7 @@
   license_url: "https://creativecommons.org/licenses/by/3.0/"
   note: "tools.note.android"
 
-# JetBrains Rider
-- name: "JetBrains Rider logo"
-  image: "/media/logo/skills/rider.png"
-  author: "JetBrains s.r.o."
-  author_url: "https://www.jetbrains.com/"
-  source: "JetBrains Brand Assets"
-  source_url: "https://www.jetbrains.com/company/brand/"
-  license: "Trademark of JetBrains s.r.o."
-  license_url: "https://www.jetbrains.com/company/brand/"
-  note: "tools.note.jetbrains.rider"
-
-# JetBrains WebStorm
-- name: "JetBrains WebStorm logo"
-  image: "/media/logo/skills/webstorm.png"
-  author: "JetBrains s.r.o."
-  author_url: "https://www.jetbrains.com/"
-  source: "JetBrains Brand Assets"
-  source_url: "https://www.jetbrains.com/company/brand/"
-  license: "Trademark of JetBrains s.r.o."
-  license_url: "https://www.jetbrains.com/company/brand/"
-  note: "tools.note.jetbrains.webstorm"
-
-# Blender
-- name: "Blender logo"
-  image: "/media/logo/skills/blender.png"
-  author: "Blender Foundation"
-  author_url: "https://www.blender.org/"
-  source: "Blender Foundation logo guidelines"
-  source_url: "https://www.blender.org/about/logo/"
-  license: "Registered trademark of Blender Foundation"
-  license_url: "https://www.blender.org/about/trademark-policy/"
-  note: "tools.note.blender"
+  ## 4. 2D & 3D Pipeline ##
 
 # Adobe Photoshop
 - name: "Adobe Photoshop icon"
@@ -112,3 +98,27 @@
   trademark: "Adobe"
   trademark_url: "https://www.adobe.com/legal/permissions/trademarks.html"
   note: "tools.note.photoshop"
+
+# Blender
+- name: "Blender logo"
+  image: "/media/logo/skills/blender.png"
+  author: "Blender Foundation"
+  author_url: "https://www.blender.org/"
+  source: "Blender Foundation logo guidelines"
+  source_url: "https://www.blender.org/about/logo/"
+  license: "Registered trademark of Blender Foundation"
+  license_url: "https://www.blender.org/about/trademark-policy/"
+  note: "tools.note.blender"
+
+  ## 5. Supporting / Web ##
+
+# JetBrains WebStorm
+- name: "JetBrains WebStorm logo"
+  image: "/media/logo/skills/webstorm.png"
+  author: "JetBrains s.r.o."
+  author_url: "https://www.jetbrains.com/"
+  source: "JetBrains Brand Assets"
+  source_url: "https://www.jetbrains.com/company/brand/"
+  license: "Trademark of JetBrains s.r.o."
+  license_url: "https://www.jetbrains.com/company/brand/"
+  note: "tools.note.jetbrains.webstorm"
