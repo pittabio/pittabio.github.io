@@ -3,7 +3,7 @@
         "echoes": {
             "name": "Echoes of the Witch Wood",
             "desc": [
-                "<h1 class='tag'>Cancelled</h1>",
+                "<span class='tag'>Cancelled</span>",
                 "<br>",
                 "An internal <strong>action platformer</strong> prototype with two playable characters,",
                 "a shared ability interface system, environmental mechanics, enemy AI,",
@@ -16,7 +16,7 @@
         "pyramid": {
             "name": "Project Pyramid",
             "desc": [
-                "<h1 class='tag'>Standby</h1>",
+                "<span class='tag'>Standby</span>",
                 "<br>",
                 "A team-developed action-adventure game set in ancient Egypt.",
                 "I implemented the <strong>gameplay AI system</strong> — stealth perception, Behavior Tree,",

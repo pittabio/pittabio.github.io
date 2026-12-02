@@ -89,8 +89,7 @@ main {
 
 h1 {
     @include display-text(
-        clamp(2.5rem, 6vw, 5rem),
-        $mb: 1.5rem
+        clamp(2.5rem, 6vw, 5rem)
     );
 
     align-self: center;
@@ -100,8 +99,7 @@ h1 {
 h2 {
     @include display-text(
         clamp(2rem, 5vw, 3.5rem),
-        $mb: 1.25rem,
-        $lh: 1.2,
+        $lh: 1.2
     );
 
     align-self: center;
@@ -195,8 +193,6 @@ em {
     color: var(--accent);
     letter-spacing: 0.14em;
     text-transform: uppercase;
-
-    margin-bottom: .5rem;
 }
 
     /* # Layout # */
@@ -233,6 +229,10 @@ article {
 .cont {
     @include container-style;
     padding-top: var(--pad-top);
+}
+
+.cont, article {
+    gap: 1.5rem; // Automatically manages the space between all flex children, without any messy margins
 }
 
 // Default site container

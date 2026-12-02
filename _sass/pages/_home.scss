@@ -102,43 +102,64 @@
     /* The hero container */
     .hero {
         @include base.container-style (
-            $direction: column
+            $direction: column,
+            $align: stretch,
+            $text: center
         );
 
-        // Layout
-        //padding-top: calc(var(--pad-top) * -1);
-        //gap: var(--main-gap);
+        // Overwrites the gap
+        gap: 1.25rem;
 
-        // The hero text section
-        div {
+        // Allow all elements to become direct flex children of .hero and respect the numerical order
+        .desc, article, .block-header {
             display: contents;
-
-            > .tag { order: 1; }
-            > .title {
-                order: 2;
-                align-self: center;
-                justify-self: center;
-            }
-            > p { order: 4; }
-            > .btn.big  {
-                order: 5;
-                .arrow { display: none; }
-            }
-            > .info-box { order: 6; }
         }
 
-        // Image layout
-        > img {
+        // Centered tag
+        .tag {
+            order: 1;
+            align-self: center;
+            text-align: center;
+        }
+
+        // Centered title
+        article .title,
+        .title {
+            order: 2;
+            align-self: center;
+            justify-self: center;
+            text-align: center;
+            margin-top: -0.25rem;
+        }
+
+        // Image
+        img {
             order: 3;
             flex: 0 1 auto;
             width: 100%;
             max-width: 320px;
             height: auto;
             min-width: 0;
+            margin: .5rem auto;
+            align-self: center;
+        }
+
+        // Text - paragraph
+        p {
+            order: 4;
+            align-self: flex-start;
+            text-align: left;
+        }
+
+        // The button
+        .btn.big {
+            order: 5;
+            align-self: center;
         }
 
         // The info container
         .info-box {
+            order: 6;
             display: grid;
             grid-template-columns: repeat(2, auto);
             justify-content: center;
