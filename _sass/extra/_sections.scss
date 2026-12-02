@@ -43,7 +43,7 @@
 
 /* CARD mixin */
 @mixin card (
-    // The containter properties
+    // The container properties
     $justify: flex-start,
     $align: center,
     // The card properties
@@ -93,6 +93,13 @@
 .card {
     // Include the card mixin
     @include card;
+
+    // Center the tag on the card
+    .tag {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
 
     // The title link
     .mini-title {
