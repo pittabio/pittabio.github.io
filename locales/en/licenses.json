@@ -112,6 +112,16 @@
                 "<br>",
                 "No endorsement implied."
             ],
+            "jetbrains": {
+                "rider": "Copyright © 2026 JetBrains s.r.o. Rider and the Rider logo are trademarks of JetBrains s.r.o.",
+                "webstorm": "Copyright © 2026 JetBrains s.r.o. WebStorm and the WebStorm logo are trademarks of JetBrains s.r.o."
+            },
+
+            "gitkraken": [
+                "The GitKraken logo is a trademark of GitKraken (formerly Axosoft) used for identification and promotional purposes in accordance with GitKraken's branding guidelines.",
+                "<br>",
+                "No affiliation or endorsement by GitKraken is implied."
+            ],
             "github": [
                 "GITHUB®, the GITHUB® logo design, the INVERTOCAT logo design, OCTOCAT®, and the OCTOCAT® logo design are trademarks of GitHub, Inc., registered in the United States and other countries.",
                 "<br>",
@@ -123,27 +133,26 @@
                 "The GitLab logo is used for identification purposes only.",
                 "This usage is not affiliated with, endorsed, sponsored, or approved by GitLab Inc. No logo usage implies any official partnership."
             ],
-            "gitkraken": [
-                "The GitKraken logo is a trademark of GitKraken (formerly Axosoft) used for identification and promotional purposes in accordance with GitKraken's branding guidelines.",
-                "<br>",
-                "No affiliation or endorsement by GitKraken is implied."
+
+            "windows": [
+                "This logo image consists only of simple geometric shapes or text.",
+                "It does not meet the threshold of originality needed for copyright protection, and is therefore in the public domain.",
+                "Although it is free of copyright restrictions, this image may still be subject to other restrictions (copyright Microsoft).",
+                "This work includes material that may be protected as a trademark in some jurisdictions (trademark Microsoft)."
             ],
             "android": [
                 "Android is a trademark of Google LLC.",
                 "The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License."
             ],
-            "jetbrains": {
-                "rider": "Copyright © 2026 JetBrains s.r.o. Rider and the Rider logo are trademarks of JetBrains s.r.o.",
-                "webstorm": "Copyright © 2026 JetBrains s.r.o. WebStorm and the WebStorm logo are trademarks of JetBrains s.r.o."
-            },
-            "blender": [
-                "Blender is a registered trademark (®) of the Blender Foundation in EU and USA. The Blender logo itself is property of the Blender Foundation.",
-                "The logo and the brand name “Blender” are not part of the GNU GPL, and can only be used commercially by the Blender Foundation on products, websites, and publications."
-            ],
+
             "photoshop": [
                 "Adobe and Photoshop are either registered trademarks or trademarks of Adobe in the United States and/or other countries.",
                 "<br>",
                 "Used for identification only, no affiliation or endorsement implied."
+            ],
+            "blender": [
+                "Blender is a registered trademark (®) of the Blender Foundation in EU and USA. The Blender logo itself is property of the Blender Foundation.",
+                "The logo and the brand name “Blender” are not part of the GNU GPL, and can only be used commercially by the Blender Foundation on products, websites, and publications."
             ]
         }
     },

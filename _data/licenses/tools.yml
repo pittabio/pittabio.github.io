@@ -74,6 +74,16 @@
 
   ## 3. Platforms ##
 
+# Windows
+- name: "Windows 11 logo"
+  image: "/media/logo/skills/windows.png"
+  author: "OAOV"
+  source: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Windows_logo_-_2021.svg"
+  license: "Public Domain"
+  license_url: "https://en.wikipedia.org/wiki/Public_domain"
+  note: "tools.note.windows"
+
 # Android
 - name: "Android robot logo"
   image: "/media/logo/skills/android.png"
