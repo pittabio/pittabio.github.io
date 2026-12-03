@@ -26,7 +26,7 @@
 
     // h3 titles space after a paragraph
     h3 {
-        margin-top: 2rem;
+        margin-top: 1.25rem;
     }
 
     // Every section
@@ -118,28 +118,35 @@
 @media (max-width: 768px) {
     #license {
         // Center titles
-        h2, h3 {
+        h3 {
             align-self: center;
+        }
+
+        // Center block header
+        .block-header {
+            align-items: center;
             text-align: center;
         }
 
-        // h3 titles space after a paragraph
-        h3 {
-            margin-top: 3rem;
+        // Article margin
+        article {
+            margin-top: 1.5rem;
         }
 
-        // The summary links - first section
+        // The summary links grid
         #summary {
-            // The box border
+            // The box border and margin
             border: 1px var(--accent) solid;
+            margin: 1.5rem auto 0 auto;
 
             // Display a grid
             display: grid;
             grid-template-columns: repeat(3, auto);
 
-            // Center
+            // Center all
             justify-content: center;
-            margin: 1.5rem auto 0 auto;
+            justify-items: center;
+            align-items: center;
         }
     }
 }
