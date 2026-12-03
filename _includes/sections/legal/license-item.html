@@ -10,8 +10,12 @@ NOTE: ITEM is a `_data` entry with these fields:
     name          = "name.to.include"       (plain text, not translated)
     image         = "/image/source"         (optional, used only if svg is missing)
     svg           = "svg-class"             (optional, used only if image is missing)
+
     author        = "author.name"           (optional)
     author_url    = "/link/to/include"      (optional, only together with author)
+
+    authors       = list of { name, url (optional) } (optional, alternative to author)
+
     source        = "source.name"           (text of the source link)
     source_url    = "/link/to/include"      (optional, the source is shown only if present)
     license       = "license.name"          (optional)
@@ -38,8 +42,20 @@ Each optional field is rendered in the list only if it is present.
 
     <!-- The list -->
     <dl>
-        <!-- Author -->
-        {% if i.author %}
+        <!-- Author(s) -->
+        {% if i.authors %}
+            {% if i.authors.size > 1 %}
+                <dt data-i18n-html="item.authors"></dt>
+            {% else %}
+                <dt data-i18n-html="item.author"></dt>
+            {% endif %}
+            <dd>
+                {%- for a in i.authors -%}
+                    {%- if a.url -%}<a href="{{ a.url }}">{{ a.name }}</a>{%- else -%}{{ a.name }}{%- endif -%}
+                    {%- unless forloop.last -%}, {% endunless -%}
+                {%- endfor -%}
+            </dd>
+        {% elsif i.author %}
             <dt data-i18n-html="item.author"></dt>
             {% if i.author_url %}
                 <dd><a href="{{ i.author_url }}">{{ i.author }}</a></dd>
@@ -55,7 +71,7 @@ Each optional field is rendered in the list only if it is present.
         {% endif %}
 
         <!-- License copyright -->
-        {%  if i.license %}
+        {% if i.license %}
             <dt data-i18n="item.license"></dt>
             <dd>
                 {% if i.license_url %}

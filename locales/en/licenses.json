@@ -69,6 +69,7 @@
 
     "item": {
         "author": "Author",
+        "authors": "Authors",
         "source": "Source",
         "license": "License",
         "note": "Note",
@@ -153,6 +154,10 @@
             "blender": [
                 "Blender is a registered trademark (®) of the Blender Foundation in EU and USA. The Blender logo itself is property of the Blender Foundation.",
                 "The logo and the brand name “Blender” are not part of the GNU GPL, and can only be used commercially by the Blender Foundation on products, websites, and publications."
+            ],
+            "linux": [
+                "The copyright holder of this file allows anyone to use it for any purpose, provided that the copyright holder is properly attributed.",
+                "Redistribution, derivative work, commercial use, and all other use is permitted. "
             ]
         }
     },
