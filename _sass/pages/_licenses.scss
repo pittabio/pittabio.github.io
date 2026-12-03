@@ -4,19 +4,43 @@
     // This page reads better with content starting from the left.
     align-items: flex-start;
     padding-top: var(--pad-top);
+    width: 100%;
+
+    article {
+        align-items: flex-start;
+        text-align: left;
+
+        .title {
+            align-self: flex-start;
+            text-align: left;
+            width: 100%;
+        }
+    }
+
+    // Align titles to the left
+    h2, h3 {
+        align-self: flex-start;
+        text-align: left;
+        width: 100%;
+    }
+
+    // h3 titles space after a paragraph
+    h3 {
+        margin-top: 2rem;
+    }
 
     // Every section
     section {
         scroll-margin-top: calc(var(--hedr-h) + 1rem);
+        width: 100%;
     }
 
     // The summary links - first section
     #summary {
         align-self: center;
-        align-content: center;
         justify-self: center;
-        justify-items: center;
 
+        margin-top: 1.5rem;
         max-width: fit-content;
         border: 1px var(--accent) solid;
         padding: 1rem 2rem;
@@ -25,7 +49,7 @@
 
     // Stretch these to the full container width so their text actually
     // starts at the left edge, instead of being a centered narrow block.
-    h3, h4, p,
+    h3, p,
     .license-item {
         align-self: stretch;
         align-items: flex-start;
@@ -93,18 +117,29 @@
 
 @media (max-width: 768px) {
     #license {
+        // Center titles
+        h2, h3 {
+            align-self: center;
+            text-align: center;
+        }
+
+        // h3 titles space after a paragraph
+        h3 {
+            margin-top: 3rem;
+        }
+
         // The summary links - first section
         #summary {
-            flex-direction: column;
-            align-self: center;
-            align-content: center;
-            justify-self: center;
-            justify-items: center;
+            // The box border
+            border: 1px var(--accent) solid;
 
+            // Display a grid
             display: grid;
             grid-template-columns: repeat(3, auto);
 
-            border: 1px var(--accent) solid;
+            // Center
+            justify-content: center;
+            margin: 1.5rem auto 0 auto;
         }
     }
 }
