@@ -112,17 +112,6 @@
   license_url: "https://help.ko-fi.com/hc/en-us/articles/10598202486429-Copyright-Guidelines"
   note: "social.note.kofi"
 
-# PayPal
-- name: "PayPal vertical full color"
-  image: "/media/logo/support/paypal.png"
-  author: "PayPal"
-  author_url: "https://newsroom.paypal-corp.com/"
-  source: "PayPal Newsroom - Media Resources"
-  source_url: "https://newsroom.paypal-corp.com/media-resources"
-  license: "Trademark of PayPal"
-  license_url: "https://www.paypal.com/it/legalhub/paypal/useragreement-full#other"
-  note: "social.note.paypal"
-
 # Microsoft Rewards
 - name: "Microsoft Rewards Logo"
   image: "/media/logo/support/ms-rewards.png"
